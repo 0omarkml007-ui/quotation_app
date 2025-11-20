@@ -1,0 +1,65 @@
+name: quotation_app1
+description: A new Flutter project.
+
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Yeh icons ke liye hai
+  cupertino_icons: ^1.0.2
+  provider: ^6.1.5+1
+  path_provider: ^2.1.5
+  image_picker: ^1.2.0
+  signature: ^6.3.0
+  uuid: ^4.5.1
+  intl: ^0.20.2
+  dotted_border: ^3.1.0
+  shared_preferences: ^2.5.3
+  pdf: ^3.11.3
+  printing: ^5.14.2
+  
+  # File pick karne ke liye
+  file_picker: ^8.0.6
+  # Storage ki permission ke liye
+  permission_handler: ^11.3.1
+  
+  # Links kholne ke liye
+  url_launcher: ^6.3.1
+  # Share dialog ke liye
+  share_plus: ^12.0.1
+  number_to_words_english: ^3.0.4
+  
+  # Image crop karne ke liye
+  image_cropper: ^10.0.0
+
+  # --- YEH LINE YAHAN HONI CHAHIYE ---
+  flutter_contacts: ^1.1.8
+  # -----------------------------------
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^2.0.0
+  
+  flutter_launcher_icons: ^0.13.1 
+
+# Icons Configuration
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/icon/app_icon.png"
+
+flutter:
+  uses-material-design: true
+  
+  assets:
+    - assets/images/ 
+    - assets/icon/
